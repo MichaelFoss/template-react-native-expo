@@ -87,6 +87,26 @@ This is separate from day-to-day development. Use it when you need an
 installable APK for local QA, manual device testing, or handoff outside the Expo
 dev server workflow.
 
+## Intentional Defaults
+
+Included by design:
+
+- Expo-first workflow
+- Yarn-first scripts
+- Alias-based imports with `@` mapped to `src`
+- Repo-driven `lint`, `format`, and `test` commands
+- Minimal example app structure built around `Home`, `Counter`, and `useCounter`
+- Local Android APK build support
+
+Not included by default:
+
+- Navigation
+- Camera logic
+- Feature-specific assets
+- Device-specific workaround logic
+- `expo run:*` as the primary workflow
+- `expo lint`
+
 ## Structure
 
 - `App.tsx`: Thin app root
