@@ -1,7 +1,9 @@
 {
   "name": "template-react-native-expo",
   "description": "Minimal Expo-first React Native template with alias-based imports, Jest testing, and repo-driven validation.",
+  "private": false,
   "license": "MIT",
+  "packageManager": "yarn@1.22.22",
   "keywords": [
     "expo",
     "react-native",
