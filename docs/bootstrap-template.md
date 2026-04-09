@@ -1,4 +1,3 @@
-
 # React Native Expo Template Bootstrap
 
 Build a minimal, reusable Expo-first React Native template that includes the
