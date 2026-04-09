@@ -10,6 +10,16 @@ yarn install
 yarn start
 ```
 
+## Scripts
+
+- `yarn start`: Start the Expo dev server
+- `yarn android`: Open the app in Android
+- `yarn ios`: Open the app in iOS
+- `yarn web`: Run the app on web
+- `yarn lint`: Run ESLint and Markdown linting
+- `yarn format`: Check Prettier formatting
+- `yarn test`: Run the Jest test suite
+
 ## Structure
 
 - `App.tsx`: Thin app root
