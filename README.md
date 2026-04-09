@@ -1,50 +1,62 @@
-# Welcome to your Expo app 👋
+# React Native Expo Template
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Minimal Expo-first React Native template with a small example app, alias-based
+imports, and repo-driven validation.
 
-## Get started
+## Getting Started
 
-1. Install dependencies
+Requirements:
 
-   ```bash
-   npm install
-   ```
+- Node.js 22 or another current Node LTS release
+- Yarn Classic (`1.22.x`)
+- Xcode for iOS, Android Studio for Android, or Expo Go for device testing
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+yarn install
+yarn start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Then choose a target from the Expo CLI:
 
-## Learn more
+- Press `i` for iOS
+- Press `a` for Android
+- Press `w` for web
 
-To learn more about developing your project with Expo, look at the following resources:
+This template keeps the Expo app config in `app.json` and the sample UI in
+`App.tsx` plus `src/`.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Scripts
 
-## Join the community
+- `yarn start`: Start the Expo dev server
+- `yarn android`: Open the app in Android
+- `yarn ios`: Open the app in iOS
+- `yarn web`: Run the app on web
+- `yarn lint`: Run ESLint and Markdown linting
+- `yarn lint:fix`: Apply ESLint and Markdown lint fixes
+- `yarn format`: Check Prettier formatting
+- `yarn format:fix`: Write Prettier formatting changes
+- `yarn test`: Run the Jest test suite
 
-Join our community of developers creating universal apps.
+## Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `App.tsx`: Thin app root
+- `app.json`: Expo app metadata and platform config
+- `src/components`: Reusable UI components
+- `src/screens`: Screen-level components
+- `src/hooks`: Custom hooks
+- `src/constants`: Shared constants
+- `docs/AGENTS.md`: Repository workflow rules for agent-driven work
+
+## Example App
+
+The included example keeps the template intentionally small:
+
+- `Home` owns state through `useCounter`
+- `Counter` stays presentational
+- `@` resolves to `src` for internal imports
+
+## Validation
+
+- `yarn lint`
+- `yarn format`
+- `yarn test`
