@@ -11,14 +11,16 @@
   ],
   "version": "1.0.0",
   "scripts": {
+    "dev": "expo start",
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "eslint . && markdownlint-cli2 \"**/*.md\" \"!node_modules/**\"",
-    "lint:fix": "eslint . --fix && markdownlint-cli2 --fix \"**/*.md\" \"!node_modules/**\"",
-    "format": "prettier . --check",
-    "format:fix": "prettier . --write",
+    "build:android:apk:local": "./scripts/build.android.apk.local.sh",
+    "lint": "eslint . && markdownlint-cli2",
+    "lint:fix": "eslint . --fix && markdownlint-cli2 --fix",
+    "format": "prettier . --check && markdownlint-cli2",
+    "format:fix": "prettier . --write && markdownlint-cli2 --fix",
     "test": "jest --watchman=false"
   },
   "dependencies": {

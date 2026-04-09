@@ -1,0 +1,17 @@
+{
+  "config": {
+    "default": true,
+
+    "MD013": {
+      "line_length": 80,
+      "code_blocks": false,
+      "headings": false,
+      "tables": false
+    },
+    "MD024": {
+      "siblings_only": true
+    },
+    "MD033": false
+  },
+  "globs": ["**/*.md", "!node_modules/**", "!.expo/**"]
+}
