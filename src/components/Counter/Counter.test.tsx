@@ -1,8 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react-native';
 
+import { Counter } from '@/components/Counter/Counter';
 import { COUNTER_BUTTON_LABEL } from '@/constants/app';
-
-import { Counter } from './Counter';
 
 describe('Counter', () => {
   it('renders the current count', () => {

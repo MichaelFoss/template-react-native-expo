@@ -1,25 +1,35 @@
 # React Native Expo Template
 
-Minimal Expo-first React Native template scaffold.
+Minimal Expo-first React Native template with a small example app, alias-based
+imports, and repo-driven validation.
 
-## Setup
+## Getting Started
 
 ```sh
 yarn install
 yarn start
 ```
 
-## Scripts
+## Structure
 
-- `yarn lint`: Run the current Expo ESLint configuration
+- `App.tsx`: Thin app root
+- `src/components`: Reusable UI components
+- `src/screens`: Screen-level components
+- `src/hooks`: Custom hooks
+- `src/constants`: Shared constants
+- `src/utils`: Utility helpers
+- `docs/AGENTS.md`: Repository workflow rules for agent-driven work
 
-## Working Agreement
+## Example App
 
-- Agent workflow lives in `docs/AGENTS.md`
-- Active feature definition lives in `docs/bootstrap-template.md`
-- Validation should use repo scripts whenever possible
+The included example keeps the template intentionally small:
 
-## Current Status
+- `Home` owns state through `useCounter`
+- `Counter` stays presentational
+- `@` resolves to `src` for internal imports
 
-- RN-1 aligns the repo to the intended template structure
-- Example feature code and additional tooling land in later tickets
+## Validation
+
+- `yarn lint`
+- `yarn format`
+- `yarn test`
