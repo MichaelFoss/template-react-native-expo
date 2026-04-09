@@ -17,7 +17,6 @@ yarn start
 - `src/screens`: Screen-level components
 - `src/hooks`: Custom hooks
 - `src/constants`: Shared constants
-- `src/utils`: Utility helpers
 - `docs/AGENTS.md`: Repository workflow rules for agent-driven work
 
 ## Example App
